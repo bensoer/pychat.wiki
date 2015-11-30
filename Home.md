@@ -1,4 +1,3 @@
-#Resources
 
 #Resources
 How to Dynamicaly Load All .py in A Directory:
